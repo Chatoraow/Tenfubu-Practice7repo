@@ -1,0 +1,33 @@
+# .aiignore (Antigravity用 コンテキスト除外リスト)
+
+# プロンプトによるコンテキスト汚染を防止
+AI_Docs/00_SystemPrompts/
+
+# 天才会議の発散ログをメインエージェント等の視界から遮断する（必要に応じて調整）
+# AI_Docs/01_Brainstorming/
+
+# UE5 Binary & Cache (絶対に見せない)
+UE5_7/Content/
+UE5_7/Saved/
+UE5_7/Intermediate/
+UE5_7/Binaries/
+UE5_7/DerivedDataCache/
+UE5_7/Build/
+
+# Visual Studio / IDE (不要なノイズ)
+UE5_7/.vs/
+UE5_7/.vsconfig
+UE5_7/*.sln
+UE5_7/*.suo
+UE5_7/*.xcworkspace
+UE5_7/*.xcodeproj
+
+# エディタ全般の設定ファイル（ルートにあっても無視）
+**/.idea/
+**/.vscode/
+
+# その他不要なログやアセット
+*.log
+*.dmp
+*.uasset
+*.umap

@@ -1,0 +1,22 @@
+# .gitignore - UE5 & IDE Ignore Rules
+
+# UE5 テンポラリ・キャッシュ・ビルドファイル
+UE5_7/Binaries/
+UE5_7/Build/
+UE5_7/DerivedDataCache/
+UE5_7/Intermediate/
+UE5_7/Saved/
+
+# Visual Studio / IDE 関連
+UE5_7/.vs/
+UE5_7/.vsconfig
+UE5_7/*.sln
+UE5_7/*.suo
+UE5_7/*.xcworkspace
+UE5_7/*.xcodeproj
+**/.idea/
+**/.vscode/
+
+# OSの自動生成ファイル
+.DS_Store
+Thumbs.db
