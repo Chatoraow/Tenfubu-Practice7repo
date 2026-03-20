@@ -24,13 +24,17 @@
 2.  **メッシュの設定**: `SkeletalMesh` コンポーネントに任意のキャラクターモデル（UE5マネキン等）をセットし、位置と回転を調整します。
 3.  **入力設定**: 詳細パネル（Details）の `InputConfig` プロパティに、先ほど作成した `DA_InputConfig` をセットします。
 
-## 4. ワールド設定の更新
+## 4. GameMode の作成と設定
 
-1.  使用している **GameMode** を開き、`Default Pawn Class` を `BP_PlayerCharacter` に変更します。
-2.  プレイ（PIE）を開始し、以下の動作を確認してください：
-    -   WASD での移動。
-    -   マウスカーソルの方向にキャラクターが回転すること。
-    -   クリック時に Output Log に `[Tenka] Player Attack Triggered!` と表示されること。
+1.  コンテンツブラウザで右クリック > Blueprint Class を選択。
+2.  親クラスに `GameModeBase` を指定し、名前を `BP_TenkaGameMode` とします。
+3.  `BP_TenkaGameMode` を開き、詳細パネルの **Default Pawn Class** に `BP_PlayerCharacter` を設定します。
+
+## 5. プロジェクト設定の更新
+
+1.  エディタ上部の Settings > **Project Settings** を開きます。
+2.  Maps & Modes カテゴリを選択し、**Default GameMode** に作成した `BP_TenkaGameMode` をセットします。
+3.  これで、プレイ（PIE）開始時に自動的に `BP_PlayerCharacter` がスポーンするようになります。
 
 ---
 > [!TIP]
